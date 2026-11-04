@@ -39,3 +39,10 @@ another house on top of it and a wooden catwalk round it. In the rain, people cr
 from balcony to balcony to keep dry. A single person might have one room built into
 the side of a stack, with a stovepipe and a skylight, and beyond the skylight the
 rooftops are smoke and steam.
+
+## Episode 9
+
+The walkways round the stacked houses are fenced with ropes, and the roofs of the row
+below lie about a storey down. For somewhere to live without guild work: taverns are
+for a couple of nights, a bunkhouse for anything longer. The Stacks are cheapest; it
+gets dearer, and safer, further away.

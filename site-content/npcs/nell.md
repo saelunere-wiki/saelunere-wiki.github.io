@@ -48,3 +48,8 @@ is what they do already: the workers tell [[Madame Rooke]] what they hear, and R
 knows it. They settled that Nell will tell Rooke as usual and tell Lark too, without
 telling Rooke that Lark asked. *"I can be nonchalant."* She asked whether Lark was
 going to beat someone up.
+
+## Episode 9
+
+[[Madame Rooke]] has given [[Lark]] nights in Nell's room when Nell is not working, if
+Nell agrees. Nobody has asked her yet.

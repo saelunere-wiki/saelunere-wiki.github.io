@@ -113,3 +113,9 @@ College file.
 Calder, to Billiam: *"he's definitely in this."* Billiam agreed that his father is
 hiding something, and said the others have treated him better these last few weeks
 than his father has.
+
+## Episode 9
+
+[[Annie Buckman|Annie]], to Billiam: *"Your father's never around... He's married to his
+work more than he's married to me."* It would not surprise her if he knew about
+[[Denton]]. Billiam has left home.

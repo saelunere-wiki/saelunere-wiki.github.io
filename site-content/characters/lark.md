@@ -280,3 +280,20 @@ it's Denton. I hope he beats him up."* When the fighting started she went in thr
 the others: *"Denton, she's married! What are you doing?"* She shoved him, **took
 Billiam's punch in the face** when it missed him, and swept Denton's legs from under
 him with her staff.
+
+## Episode 9
+
+She asked [[Denton]] in the street whether he knew Annie was married. Then she left for
+[[Salador's Slip]] at about five, and came running back when the fight started; the big
+one hit her twice. To the fighters as they left: *"Your friend Hollis is a thief,
+remember that!"*
+
+At the Slip, [[Emory]] let her in and [[Delia]] let her clean up without paying.
+[[Madame Rooke]] judged the letter a success and called **her debt to the house fully
+repaid**. She paid one mark and kept the other as a down payment on nights in
+[[Nell]]'s room when Nell is not working, if Nell agrees. Then she offered Lark less
+savoury work, criminal, possibly beating people up, and **Lark said yes**.
+
+She bought two pairs of trousers, a collared shirt and a light jacket at a cheap
+market, to be less recognisable to the Porters, and believed Calder's account of his
+arm.

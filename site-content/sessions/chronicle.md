@@ -44,5 +44,5 @@ text: A dead man run by an essence core steps out of the crate at [[Claringbold'
 date: Tide 06, 756
 episode: 8-9
 status: open
-text: Alfie gives up ten of the cores from [[Shrapnel]]'s safe and runs. Billiam comes home to find his mother with [[Denton]], and leaves for good. [[Hollis]] brings boxers to the door and goes off the walkway.
+text: Alfie gives up ten of the cores from [[Shrapnel]]'s safe and runs. Billiam finds his mother with [[Denton]] and leaves home, and [[Hollis]] brings fighters from [[The Firebox]] to his door.
 ```

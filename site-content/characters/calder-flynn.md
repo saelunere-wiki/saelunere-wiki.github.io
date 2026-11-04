@@ -237,3 +237,21 @@ the fighting started he and Felix both shouted *"Stop the fighting!"* with their
 voices made huge by magic, and it did nothing. He got between Billiam and Denton and
 could not hold them apart. Under Aeska's silence he shouted with no sound coming out,
 and his *"Stop!"* landed as the silence dropped, into a room gone still.
+
+## Episode 9
+
+When [[Hollis]]'s crew came up the street he told them the house was his, that he had
+moved in about six weeks ago and had never heard of a Billy. Then Billiam opened the
+door, and the big one punched him in the face and broke his nose.
+
+On the walkway **he took his glove off** and held a spell ready. The others saw his
+hand for the first time: the skin a warm red, and as he cast, the veins burning
+brighter red, almost as if on fire. His magic missiles dropped the big one. The players
+were told the man died; the characters do not know. A second volley hit the other
+man, who ran.
+
+That night Felix asked him about the arm. He was born this way, all his life; it gets
+stronger whenever he handles fire; it does not hurt; the gloves and long sleeves are
+because it draws eyes. Lark believed every word. Of the cores: better the party has
+them than the other side. At the warehouse he found an alley behind it with ways up
+to the roof, and he offered to lend Felix his thieves' tools.

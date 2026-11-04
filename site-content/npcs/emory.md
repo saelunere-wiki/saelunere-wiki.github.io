@@ -36,3 +36,8 @@ was clean this time: *"That is an improvement."*
 ## Episode 7
 
 He is only on the door at night. By day the house has no doorman.
+
+## Episode 9
+
+Let [[Lark]] in, looking down his nose at her. [[Madame Rooke]] says he is *"tougher than
+he looks"*.

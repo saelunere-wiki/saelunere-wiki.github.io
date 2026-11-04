@@ -189,3 +189,21 @@ fighting!"* with their voices made huge, and it did nothing. He saw Aeska pick u
 sack of cores and put it away. He told Aeska to hold Denton while he held Billiam, and
 when Aeska said Billiam would not thank them for it: *"I don't care."* At the end he
 held Billiam in mid-punch.
+
+## Episode 9
+
+His thunderclap threw [[Hollis]] and [[Alfie]] off the walkway, a storey down onto the
+roofs, and pinned the three fighters against the ropes. To the woman: *"He also stole
+it from someone."* When the big one was down he tried healing on him. It did nothing,
+and none of them could tell exactly why.
+
+He means to ask [[Lucile Fexfield|Lucile]] about the cores, and suggested trading them
+for [[Shrapnel]]'s freedom; Billiam thought it an interesting idea. He bought two sets of
+plainer Stacks clothing in place of his guild outfit.
+
+That night he led the others on [[The Circular]] to
+[[The Abandoned Warehouse|the warehouse]], and knew the door his parents brought him to.
+Shaken, he remembered more: **Theo's man only looked in through the windows** and never
+went in, and he himself did not clear the place; there were other abominations in it
+when he ran. He remembers a skylight over the room he was held in. The session ends
+there, about to go in.

@@ -279,3 +279,23 @@ something near a blind rage, went at him with his fists, and kept going through
 everything the others shouted. Denton's blows hardly told on him. Reaching over Lark
 and Calder to get at Denton, **he punched Lark in the face.** The episode ends with
 him held by Felix's magic in mid-punch.
+
+## Episode 9
+
+His mother told him she met [[Denton]] at the Institute, that his father is never
+around and is married to his work, and that she would have told him once things were
+settled. *"This isn't the reason. This is just a symptom."* He told her not to expect
+him [[The Buckman House|home]] any more, and packed what little he has. The burn marks on the living room
+wall are his, from his magic as a boy.
+
+When [[Hollis]] came to the door he cursed four of them and shut the door on his
+mother. Afterwards he told her the trouble was something at the scrapyard, and that
+they would not come back for him once he had gone. Aeska gave him back the sack of
+cores.
+
+On the way to the tavern he remembered [[Theodore Blackwood|Theo]]'s ledger: thirty
+cores owed, ten in his hands, so **Hollis took twenty**. He wants to keep the ten for
+[[Shrapnel]], not sell them, and to ask [[Lucile Fexfield|Lucile]] about them. He slept
+at [[The Lantern and Ladder]], in a room Aeska paid for, and bought clothes enough for a
+couple of weeks. Without guild work, he was told, taverns are for a couple of nights
+and a bunkhouse for longer.

@@ -22,7 +22,9 @@ Prices met in play, for scale:
 
 - **A beer** at a working tavern in the Stacks: 1 penny.
 - **A bath** at [[Salador's Slip]]: 1 penny.
-- **A room for the night** at a decent tavern: 1 mark.
+- **A room for the night** at a decent tavern (for example [[The Lantern and Ladder]]): 1 mark.
+- **Clothes**, a couple of plain outfits, enough for a couple of weeks: 1 mark.
+- **Thieves' tools**, or **a disguise kit**: 25 ducats.
 - **A fare on [[The Circular|the Circular]]**: 2 pennies.
 - **The Below Boys' toll** in [[The Bellows]]: 2 pennies a head.
 - **An ordinary essence core**, sold on: about 30 ducats.

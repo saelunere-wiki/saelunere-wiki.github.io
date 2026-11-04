@@ -76,3 +76,17 @@ were supposed to be at work... you weren't supposed to see any of this."* She tr
 shut the door, and then to steer him out. When he went for Denton she held the
 bedsheet round herself and tried to pull him off: *"Billy, stop... nothing good is
 going to come of this."*
+
+## Episode 9
+
+Alone with Billiam, she told him she met [[Denton]] at the Institute, when he came in
+for checkups on his arm. *"Your father's never around."* It would not surprise her if
+[[Professor Benjamin Buckman|Benjamin]] knew. The marriage has been distant much longer
+than any of this: *"He's married to his work more than he's married to me."* She would
+have told Billiam once she had settled things with his father. *"This isn't the
+reason. This is just a symptom."* He told her not to expect him home any more.
+
+Then [[Hollis]] brought fighters to her door, and the fight was on the walkway outside.
+Afterwards she asked who was starting fights outside their home. Billiam told her it
+was something at the scrapyard, and that he is leaving, so they will not come back for
+him: *"if you don't feel safe, feel free to go somewhere else."*

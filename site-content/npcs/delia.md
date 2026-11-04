@@ -35,3 +35,8 @@ she had helped.
 
 By day she keeps the front desk. She was surprised to see Lark so early, took a penny
 from Felix for a bath, and told him not to make any trouble: *"I'm sure you won't."*
+
+## Episode 9
+
+[[Lark]] came in bloody from a fight. Delia let her clean up without paying, and told
+her to stop getting into fights. *"Don't tell Madame Rook that I let you in again."*

@@ -248,3 +248,23 @@ Felix saw him do it. Felix wanted to hold the two of them by magic. Aeska said B
 would not thank them, and cast Silence over the room instead, hoping the shock would
 stop it. It did not. When Billiam's punch caught Lark, he dropped the silence and held
 Denton.
+
+## Episode 9
+
+He walked [[Denton]] out of the house with his clothes, and told him that if he knows
+who the husband is, he had better not come back. When [[Hollis]] came up the street he
+was the only one who knew [[Alfie]] by sight. On the walkway his thunderclap threw the
+big one and the woman over the edge, and they came back up the stairs. He cracked the
+boards under them, and took on a darker aspect of the gods to frighten the woman.
+Afterwards he gave Billiam back the sack of cores, and paid for his room at
+[[The Lantern and Ladder]].
+
+**Auric Hymn.** Opening the sack, he knew the cores: there is one in his lute,
+behind a panel on the back that he has opened before, and it is what lets the lute
+fold into a glaive-like blade. He had not known it was one of these. He changed it in
+front of them.
+
+That evening he talked [[The Baron]] into letting him play at [[The Head of Steam]] and
+drew a crowd at once. His plan: win [[Evan Langford]] back there, then angle for an
+engagement at the guild itself, with one of the others as his disguised helper.
+[[Gertrude]] and [[Alistar]] know every face but his.

@@ -62,3 +62,12 @@ Lark delivered [[Madame Rooke]]'s letter on Tide 06. Amos Tilbury was at home, a
 ended by reading it aloud on his doorstep, in front of his wife. She told him he is
 not welcome at the Slip any more, and, with Felix beside her in the shape of a howl,
 that the house has guard howls.
+
+## Episode 9
+
+[[Madame Rooke]] judged Lark's letter a success and called her debt to the house
+repaid. Lark may now sleep in [[Nell]]'s room when Nell is not working. Of what keeps
+the house safe, Rooke told her: [[Emory]], who is *"tougher than he looks"*, but mostly
+its reputation, and *"friends in many of the organisations, associations across the
+stacks"*. The house is neutral, but a favour can be called in. A guard howl would cost
+more to run than a man.

@@ -112,3 +112,21 @@ ladies, Mary, at the bathhouse, who complained that you were very rough in your
 handling of her."* He took it from her and crumpled it. Lark told him he is not
 welcome at [[Salador's Slip]] any more, and that the house has guard howls. Mrs
 Tilbury heard all of it. Lark has not yet been back to report.
+
+## Episode 9
+
+[[Lark]] reported back on the Tilbury letter. Rooke was not pleased that he will not
+come back: *"He's a paying customer at the end of the day."* The letter was a warning,
+an *"invitation to change the behaviors"*. Lark said he would never have changed, and
+Rooke let it stand as a success, and called **Lark's debt to the house fully repaid**.
+
+Of the two marks, she paid one and kept the other as a down payment on nights at the
+house: Lark may sleep in [[Nell]]'s room when Nell is not working, free, if Nell agrees,
+so long as she does not interfere with the business. Then she offered Lark less savoury
+work, criminal, possibly beating people up, and **Lark said yes**. The staff downstairs
+will send her up when something comes.
+
+Who keeps the house safe: [[Emory]] is *"tougher than he looks"*, but mostly
+reputation, and *"friends in many of the organisations, associations across the
+stacks"*. A guard howl would be *"a lot more expensive than a human employee to run"*,
+but she will consider it.

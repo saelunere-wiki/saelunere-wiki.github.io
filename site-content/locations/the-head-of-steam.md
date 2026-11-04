@@ -51,3 +51,9 @@ Leaving room five, the man in the porcelain mask, [[Mister K]], walked out throu
 wall on the alley side and vanished. Inside, [[Evan Langford]] beat [[Alistar]] with silver
 knuckles before leaving by the back, and [[Gertrude]] took him down the stairs and out
 the back past the servers, as a drunk.
+
+## Episode 9
+
+Aeska talked [[The Baron]] into letting him play in the public bar, and drew a crowd at
+once: the house rarely has music. The streets round it are nicer, towards the Furlong
+and the Core side of the city.

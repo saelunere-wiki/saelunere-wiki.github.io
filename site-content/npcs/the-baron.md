@@ -31,3 +31,8 @@ himself Valor up to play for the room at the end, as a baptism by fire.
 
 - **Runs** [[The Head of Steam]]
 - **Formerly of** [[The Porter's Guild]]
+
+## Episode 9
+
+Aeska talked him into letting him play in the public bar, and drew a crowd at once:
+[[The Head of Steam]] rarely has music.

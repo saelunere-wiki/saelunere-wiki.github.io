@@ -25,3 +25,7 @@ three hundred ducats easily, and they are worth more than that.
 
 Hollis has not sold his share. By Alfie's account he is keeping it at
 [[The Firebox]], and looking for a buyer.
+
+**Episode 9.** Aeska gave the sack back to Billiam after the fight on the walkway.
+Billiam worked out from [[Theodore Blackwood|Theo]]'s ledger that thirty were owed, so
+[[Hollis]] has the other twenty. Aeska found that his lute, Auric Hymn, runs on one too.

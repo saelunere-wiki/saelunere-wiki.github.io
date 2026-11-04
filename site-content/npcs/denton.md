@@ -35,3 +35,15 @@ up and did not try to hurt him.** He hit back only when nothing was stopping it:
 *"I'm not trying to fight anyone... Get this fucking kid off me, man."* Lark shoved
 him, and then swept his legs from under him with her staff. The episode ends with him
 on the floor, held in place by Aeska's magic.
+
+## Episode 9
+
+His full name is **Denton Pike**. Aeska walked him out of the house with his clothes.
+In the street [[Lark]] asked whether he knew Annie was married: *"No matter to me...
+it's up to her. End of the day, not a crime, is it?"* Was that why he kept giving her
+the parcels? *"I organize shifts however and you don't even work at the Brassline
+anymore."* Aeska told him that if he knows who the husband is, he had better not come
+back. *"Yeah, whatever."*
+
+[[Annie Buckman|Annie]] told Billiam she met him at the Institute, when he came in for
+checkups on his arm.

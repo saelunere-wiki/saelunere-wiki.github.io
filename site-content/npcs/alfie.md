@@ -62,3 +62,10 @@ through the skylight. Billiam let him go. He ran over the rooftops, clutching hi
 where Aeska's magic had caught him, and was lost in the smoke and steam.
 
 He left behind a linen sack with ten prototype cores in it, which Billiam took.
+
+## Episode 9
+
+He reached [[Hollis]], and came back with him and three fighters from [[The Firebox]]
+to Billiam's door the same afternoon. He did not recognise Aeska. [[Felix Klaudius|Felix]]'s
+thunderclap threw him and Hollis off the walkway onto the roofs below, and they got
+away. His ten cores are with Billiam.

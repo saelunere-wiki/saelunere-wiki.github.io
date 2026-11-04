@@ -4,6 +4,7 @@ name: Hollis
 faction: Claringbold's Yard
 group: Work & Crew
 status: Left Claringbold's Yard
+portrait: _images/hollis.webp
 pronouns: he/him
 summary: The longest-serving hand at Claringbold's Yard, gone to find other work.
 ---
@@ -50,3 +51,18 @@ and looking for a buyer for both of them.
 The party did not go to him. Aeska expects Alfie to warn him. Lark and Calder wanted
 to get there first, and Billiam said there was no reason to: what they wanted was
 information, and they had it.
+
+## Episode 9
+
+[[Alfie]] reached him. The same afternoon he came up the street to Billiam's door with
+Alfie and three fighters from [[The Firebox]], and when Billiam opened it: *"There he
+is."* He put in that Billy's family had *"owned this house since the stacks had
+started... a family heirloom"*.
+
+[[Felix Klaudius|Felix]]'s thunderclap threw him and Alfie off the walkway, a storey
+down onto the roofs, and when the party looked over, nobody was there: he got away. One
+of his fighters, of the cores: *"We're here to get fucking Hollis's shit back."*
+
+Billiam has since worked out from [[Theodore Blackwood|Theo]]'s ledger that thirty
+cores were owed and Alfie had ten: **Hollis has twenty**. Alfie had said, as the party
+heard it, that Hollis may own the Firebox, or at least has a room there.

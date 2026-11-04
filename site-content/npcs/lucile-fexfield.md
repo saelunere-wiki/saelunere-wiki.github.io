@@ -58,3 +58,7 @@ Felix's first day: a cupboard of unlabelled binders nobody had touched in years.
 Felix's second morning. She pointed him at the files and left him to it, having plenty
 of her own to do, and seems happy with his work. His pay is **one mark a morning**:
 the two marks of his first shift were a starting bonus.
+
+## Episode 9
+
+Billiam and Felix mean to ask her about the cores, since she worked with [[Shrapnel]].
