@@ -42,7 +42,7 @@ episode: 6-8
 text: A dead man run by an essence core steps out of the crate at [[Claringbold's Yard]] and kills Billiam. The others cut the core out of it and put it where his heart was, and brought him back.
 ---
 date: Tide 06, 756
-episode: 8
+episode: 8-9
 status: open
-text: Alfie gives up ten of the cores from [[Shrapnel]]'s safe and runs. Billiam comes home to find his mother with [[Denton]], and it comes to blows.
+text: Alfie gives up ten of the cores from [[Shrapnel]]'s safe and runs. Billiam comes home to find his mother with [[Denton]], and leaves for good. [[Hollis]] brings boxers to the door and goes off the walkway.
 ```
