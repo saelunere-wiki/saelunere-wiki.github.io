@@ -42,7 +42,11 @@ episode: 6-8
 text: A dead man run by an essence core steps out of the crate at [[Claringbold's Yard]] and kills Billiam. The others cut the core out of it and put it where his heart was, and brought him back.
 ---
 date: Tide 06, 756
-episode: 8-9
+episode: 8-10
+text: Alfie gives up ten of the cores and runs. Billiam finds his mother with [[Denton]] and leaves home, and [[Hollis]] brings fighters from [[The Firebox]] to his door. That night the party searches [[The Abandoned Warehouse|the warehouse]] and robs the Firebox.
+---
+date: Tide 07, 756
+episode: 10
 status: open
-text: Alfie gives up ten of the cores from [[Shrapnel]]'s safe and runs. Billiam finds his mother with [[Denton]] and leaves home, and [[Hollis]] brings fighters from [[The Firebox]] to his door.
+text: Just past midnight, [[The Corewright's Association]]'s enforcers take Billiam and Felix off the street. Lark follows them across the rooftops.
 ```
