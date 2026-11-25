@@ -3,7 +3,7 @@ type: npc
 name: Hollis
 faction: Claringbold's Yard
 group: Work & Crew
-status: Left Claringbold's Yard
+status: Robbed
 portrait: _images/hollis.webp
 pronouns: he/him
 summary: The longest-serving hand at Claringbold's Yard, gone to find other work.
@@ -66,3 +66,16 @@ of his fighters, of the cores: *"We're here to get fucking Hollis's shit back."*
 Billiam has since worked out from [[Theodore Blackwood|Theo]]'s ledger that thirty
 cores were owed and Alfie had ten: **Hollis has twenty**. Alfie had said, as the party
 heard it, that Hollis may own the Firebox, or at least has a room there.
+
+## Episode 10
+
+He lives in the one-bed flat over [[The Firebox]]. The party broke in at midnight and
+the noise woke him. He came out in his nightclothes: *"what the fuck are you doing in my
+house? Get out of here."* He dropped a bottle under Billiam's command, slipped Lark's
+grab, and when the whole party vanished he swung at an empty room. A voice told him to
+drop what he was holding or lose his life. He dropped it and ran, barging through three
+of them on the stairs and into the street. He never knew who they were.
+
+**His share of the cores was taped under his toilet cistern**, and Lark found it. He came
+back leading about ten guild enforcers, *"They broke into my fucking house"*, and left
+the chase to them.

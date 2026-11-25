@@ -8,7 +8,9 @@ summary: A boxing gym in the Stacks, which Hollis gave as his address.
 # The Firebox
 
 A boxing gym in [[The Stacks]]. [[Hollis]] gave it as his address in the employee
-records at [[Claringbold's Yard]]; whether he lives there is not known.
+records at [[Claringbold's Yard]]; he lives in the flat above it.
+
+![The Firebox](_images/the-firebox.webp)
 
 ## Episode 8
 
@@ -29,3 +31,16 @@ characters do not know.
 
 Alfie had said, as the party heard it, that Hollis may own the gym, or at least has a
 room here. The party means to come quietly, at night.
+
+## Episode 10
+
+A converted furnace at the bottom of the Stacks, on the hubwise side, in a row of old
+factories split into shops on a street of taverns. Squat brick, two storeys, no alleys,
+one front door, and over the roof a crawl space under the next layer of the Stacks.
+Behind it, a walled yard with a punching bag. The gym is built in and around the old
+furnace, and upstairs is [[Hollis]]'s one-bed flat, messy. Amateur fights are held here at
+weekends.
+
+The party broke in at midnight. Calder jammed the front lock half-turned, and Lark picked
+the back door. Hollis ran, and Lark found his share of the cores taped under the toilet
+cistern.

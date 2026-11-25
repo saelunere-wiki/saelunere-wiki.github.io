@@ -34,3 +34,9 @@ The Institute's night staff **expected [[Theodore Blackwood]] to be brought in f
 healing** after the shooting in [[Oblong Square]], and waited for him.
 
 **He never arrived.**
+
+## Episode 10
+
+On a tray in the cell where Felix was held, the party found scalpels, a bone saw and
+other surgical tools, every one stamped "IP" in a square, the Institute's mark. Lark
+took one.

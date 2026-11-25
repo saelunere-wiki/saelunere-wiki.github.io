@@ -112,3 +112,11 @@ the mindless servants a wizard can build with very high magic.
 
 Felix has met the kind before, in the place he was held: he killed one getting out,
 man-sized and weaker than this.
+
+## Episode 10
+
+Felix now knows of three kinds of abomination: the heavy-fisted one at
+[[Claringbold's Yard]], the more human one he killed in
+[[The Abandoned Warehouse|the warehouse]], and a clawed one he ran from there, which
+fits the claw marks in its floor and walls. In the chase that night he took the shape of
+a bullyboy, and the enforcers who roped him could not work out why one was there.

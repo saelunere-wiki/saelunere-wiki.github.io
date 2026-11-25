@@ -297,3 +297,20 @@ savoury work, criminal, possibly beating people up, and **Lark said yes**.
 She bought two pairs of trousers, a collared shirt and a light jacket at a cheap
 market, to be less recognisable to the Porters, and believed Calder's account of his
 arm.
+
+## Episode 10
+
+Her tools could not beat the warehouse's front lock: a small set from an old workshop,
+for maintenance and opening hatches on machinery. She lit Felix's old cell with her staff
+and took one of the stamped surgical tools. *"If they are behind this, we've got another
+group after us then."* On the walk she asked Felix about his parents.
+
+At [[The Firebox]] she climbed the front of the building, picked the back door, and spoke
+to [[Hollis]] face to face: *"Mr. Hollis, it's pretty late, but we have to talk to
+you."* After he ran, **she found the bag of cores taped under the toilet cistern.**
+
+In the chase she lifted a crate of flour from the level above **with her mind** and
+dropped it in the enforcers' path, the first time the others had seen her do it. When she
+saw someone struck down in the flour she pushed the cores into Aeska's hands, *"I think
+they got Billy!"*, and went back up the buildings. She was not seen. She is following the
+enforcers across the rooftops.

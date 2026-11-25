@@ -255,3 +255,17 @@ stronger whenever he handles fire; it does not hurt; the gloves and long sleeves
 because it draws eyes. Lark believed every word. Of the cores: better the party has
 them than the other side. At the warehouse he found an alley behind it with ways up
 to the roof, and he offered to lend Felix his thieves' tools.
+
+## Episode 10
+
+He opened the warehouse's front door when Lark could not: a special barrel lock, of a
+kind he seemed familiar with, and the others noticed. His search found the
+[[The Corewright's Association|Corewright]] paper and the work orders with Billiam, and
+he locked up on the way out.
+
+At [[The Firebox]] his false nose kept slipping off his broken one, so he went
+invisible instead, and jammed the front lock half-turned so that no key will go in.
+Billiam's whip caught him in the back of the head on the stairs. At the start of the
+chase he led the others into a dead end. With Aeska he got clear by setting rope and
+awnings alight (*"hopefully no one's house"*), and the two of them made it back to
+[[The Lantern and Ladder]].

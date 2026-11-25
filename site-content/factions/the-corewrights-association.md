@@ -51,3 +51,16 @@ and taxing [[Shrapnel]] beyond the ordinary dues.
 
 They make and keep the essence cores, and while they are their own guild, they
 generally do what [[The Guild of Engineers]] tells them.
+
+## Episode 10
+
+Under a filing cabinet in [[The Abandoned Warehouse|the warehouse]] where Felix was held,
+the party found blank Association headed paper and work orders for supplies to the
+address, signed for by [[Kerwin Aberford]]. The party heard that the Corewrights are a
+sub-guild that is supposed to follow [[The Guild of Engineers]], and that Claringbold's
+Yard paid its dues to them.
+
+That night about ten of the Association's guild enforcers, brought by [[Hollis]], chased
+the party through the bottom of the Stacks. They are trained to deal with magic users,
+and may see through invisibility. They took Billiam and Felix. Only Billiam saw whose
+men they were.

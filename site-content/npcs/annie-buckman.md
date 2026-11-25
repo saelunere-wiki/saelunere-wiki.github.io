@@ -90,3 +90,9 @@ Then [[Hollis]] brought fighters to her door, and the fight was on the walkway o
 Afterwards she asked who was starting fights outside their home. Billiam told her it
 was something at the scrapyard, and that he is leaving, so they will not come back for
 him: *"if you don't feel safe, feel free to go somewhere else."*
+
+## Episode 10
+
+The surgical tools in Felix's old cell were stamped with the
+[[The Institute of Physikers|Institute of Physikers]]' mark, and Calder raised that
+Annie works in healthcare.

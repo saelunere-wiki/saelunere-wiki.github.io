@@ -299,3 +299,22 @@ cores owed, ten in his hands, so **Hollis took twenty**. He wants to keep the te
 at [[The Lantern and Ladder]], in a room Aeska paid for, and bought clothes enough for a
 couple of weeks. Without guild work, he was told, taverns are for a couple of nights
 and a bunkhouse for longer.
+
+## Episode 10
+
+In the warehouse office his search turned up blank [[The Corewright's Association|Corewright]]
+headed paper and work orders for the building, signed for by [[Kerwin Aberford]]. Of
+[[Theodore Blackwood|Theo]]: perhaps he did find out who owned the place, and that is
+why he made the speech.
+
+At [[The Firebox]] Aeska disguised him. He fell into the back yard unhurt, cushioned by
+his magic, stopped [[Hollis]] with a command, and his magic turned the whole party
+invisible. In a changed voice: *"Hollis, drop whatever you're holding, or we will take
+your life."* Hollis never knew him.
+
+In the chase his magic took him somewhere black for a few seconds, with no light, no
+gravity and no direction. About a kilometre off, a small golden radiant shape was
+coming slowly towards him, and as it came near enough to make out, he was back,
+inside the enforcers' line. He played dead, and the last thing he saw before he was
+punched unconscious was whose they were: **the Corewright's Association's**. Only he
+knows. He was carried off.

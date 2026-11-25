@@ -268,3 +268,17 @@ That evening he talked [[The Baron]] into letting him play at [[The Head of Stea
 drew a crowd at once. His plan: win [[Evan Langford]] back there, then angle for an
 engagement at the guild itself, with one of the others as his disguised helper.
 [[Gertrude]] and [[Alistar]] know every face but his.
+
+## Episode 10
+
+He melted the warehouse's chain and padlock with heat, and in the back store found two
+ordinary essence cores in a crate and took them. Billiam's prank there, an illusion
+jumping out of a crate at him: *"Billy, what the hell?"*
+
+He disguised Billiam for [[The Firebox]], and went in another disguise himself. He used
+one of the cores on the stairs, and [[Hollis]] knocked him flat on the way out. In the
+chase he blew crates into the front runners, caught the cores Lark pushed at him, and
+tried to grab her back: *"what do you want to do against like 20 enforcers?"* He spent
+the second core on a mirror image, four of him scattering down different streets, and
+got clear with Calder. He is at [[The Lantern and Ladder]] with the bag, where the ten
+from Alfie are stashed in his room.

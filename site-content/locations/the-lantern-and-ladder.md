@@ -14,3 +14,9 @@ night.
 Aeska and [[Lark]] had rooms here before. After the fight outside the Buckman house
 Aeska paid for one for [[Billiam Buckman|Billiam]], who has left home, and the party
 talked over their plans in a rented room here that night.
+
+## Episode 10
+
+Alfie's ten cores were stashed in Aeska's room here. After the chase Aeska and Calder made
+it back with the rest and took the room for the night. Billiam and Felix did not come
+back.

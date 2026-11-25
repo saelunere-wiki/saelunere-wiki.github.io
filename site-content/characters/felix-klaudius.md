@@ -207,3 +207,26 @@ Shaken, he remembered more: **Theo's man only looked in through the windows** an
 went in, and he himself did not clear the place; there were other abominations in it
 when he ran. He remembers a skylight over the room he was held in. The session ends
 there, about to go in.
+
+## Episode 10
+
+He led the others up to the cell he was held in: the chair bolted to the floor with
+straps for the ankles, wrists and neck, facing away from the only door, and the machine
+that stood beside him gone. He never saw the faces of the people who held him. In the
+middle cell he put his hand into dried blood on the chair. He knows of three kinds of
+abomination now: the heavy-fisted one at [[Claringbold's Yard]], the more human one he
+killed there, and a clawed one he ran from. He mended the padlock on the way out.
+
+On the walk Lark asked about his parents. He was on good terms with them, and does not
+know if they are alive. In his first weeks out he and [[Theodore Blackwood|Theo]]
+checked their house and workplaces and found nothing, and Theo, a family friend, had not
+heard from them in a long time before he escaped. He got Theo by asking a scratcher.
+
+At [[The Firebox]] he went under the door as a scratcher and searched [[Hollis]]'s flat.
+**He is slowly learning to speak in that form**, though not yet in full sentences.
+
+When Billiam was taken he became a [[Constructs|bullyboy]], the first time in that form,
+and charged the five enforcers holding him. He went through them. Then the ropes went
+over him, his legs were pulled together, and he was toppled and tied. They did not see
+him change, and were puzzled why a bullyboy was there at all. Nobody knows what happens
+when the shape runs out.

@@ -43,10 +43,10 @@ text: A dead man run by an essence core steps out of the crate at [[Claringbold'
 ---
 date: Tide 06, 756
 episode: 8-10
-text: Alfie gives up ten of the cores and runs. Billiam finds his mother with [[Denton]] and leaves home, and [[Hollis]] brings fighters from [[The Firebox]] to his door. That night the party searches [[The Abandoned Warehouse|the warehouse]] and robs the Firebox.
+text: Alfie gives up ten cores and runs. Billiam leaves home over [[Denton]], and [[Hollis]] brings fighters to his door. That night they search [[The Abandoned Warehouse|the warehouse]], rob [[The Firebox]], and lose Billiam and Felix to [[The Corewright's Association]].
 ---
 date: Tide 07, 756
 episode: 10
 status: open
-text: Just past midnight, [[The Corewright's Association]]'s enforcers take Billiam and Felix off the street. Lark follows them across the rooftops.
+text: Just past midnight, Lark follows the enforcers across the rooftops.
 ```
