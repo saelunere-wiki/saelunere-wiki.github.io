@@ -269,3 +269,18 @@ Billiam's whip caught him in the back of the head on the stairs. At the start of
 chase he led the others into a dead end. With Aeska he got clear by setting rope and
 awnings alight (*"hopefully no one's house"*), and the two of them made it back to
 [[The Lantern and Ladder]].
+
+## Episode 11
+
+Of Lark going back for the others: *"It's difficult to stop her when she makes a
+mind."* He proposed blowing a hole in the spire's wall, as a last resort, and feared a
+double-cross if they traded. At [[Claringbold's Yard]] he and Aeska made one unstable
+bomb from three [[Prototype Cores|prototype cores]], and he carried it.
+
+At the prison door he said he had played with lockpicking tools as a kid. The lightning
+ward caught him. To Lark: *"Rule number one, you need to check if it's trapped."* He
+found two more doors like it, one of them warded, and picked the lock of the other. It
+was a maintenance closet.
+
+He set the charge at the prison door. In the fight a guard stopped his *Shatter*:
+*"Stop, stop, criminal scum."* *"No,"* he shouted back, and took cover.

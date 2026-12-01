@@ -30,6 +30,8 @@ them.
 
 ## The Spire
 
+![The Corewrights' Spire](_images/the-corewrights-spire.webp)
+
 The Corewrights' Spire is squat and broad, made of dark stone - wide at the base. It sits shorter than many other spires and solid on its ground, and its walls are thick enough that the windows feel like slots cut into them.
 
 There is little ornament on it. What decoration it has is cut shallow into the stone and easy to miss by day, when the tower looks plain to the point of grim.
@@ -64,3 +66,35 @@ That night about ten of the Association's guild enforcers, brought by [[Hollis]]
 the party through the bottom of the Stacks. They are trained to deal with magic users,
 and may see through invisibility. They took Billiam and Felix. Only Billiam saw whose
 men they were.
+
+## Episode 11
+
+Lark followed the enforcers to the spire and saw Billiam and Felix taken in through the
+front gate. By day, clerks and workers use the front, and enforcers come and go by the
+back. **The enforcers number in the low hundreds, and wear mustard yellow and black in
+checks**, where the Engineers wear gold and black. Aeska knew the spire as a core
+factory with offices. As the party understands it, nothing so far ties the Corewrights
+to [[Theodore Blackwood|Theo]]'s death or to the [[Prototype Cores|prototype cores]].
+
+![A Corewright enforcer](_images/corewright-enforcer.webp)
+
+### The prison
+
+Beneath the spire, a maintenance tunnel of [[The Bellows]] has been turned into a
+prison. One reinforced door seems to lead up. The other leads out to the Bellows,
+disguised as an ordinary maintenance door and warded with lightning. On Tide 07 the
+party blew it off its hinges.
+
+Cells line one side of the corridor, and [[Felix's Father]] and [[Felix's Mother]] are
+in two of them. Through glowing windows on the other side Felix saw about twenty glass
+pods, by his estimate, with an abomination being made in each. The guards carry pistols
+and batons, and know some basic magic for stopping other people's.
+
+![The prison](_images/the-corewright-prison.webp)
+
+At the end is the room where Billiam and Felix were held: stone and windowless, bright
+white under floating magical lights, with two chairs fitted with straps and metal
+collars, and machines joined to them. Something in it stopped Felix changing shape, but
+not his other magic.
+
+![The room where Billiam and Felix were held](_images/the-corewright-lab.webp)

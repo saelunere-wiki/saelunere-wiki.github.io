@@ -118,3 +118,8 @@ Alfie's share from his room: ten [[Prototype Cores|prototype cores]].
 [[The Blueprints]] that Calder took from Professor Buckman's office show the same kind
 of machine Billiam and [[Shrapnel]] took apart here, and one serial number on them
 matches Theo's ledger.
+
+## Episode 11
+
+The chain and lock were still as the party left them. Aeska and Calder made a bomb here
+from three [[Prototype Cores|prototype cores]].

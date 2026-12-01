@@ -2,7 +2,7 @@
 type: item
 name: Prototype Cores
 aliases: [Prototype Core, prototype cores, modified cores]
-summary: Essence cores of a new and more powerful kind, out of the Guild of Engineers' prototype machines. The party holds all thirty.
+summary: Essence cores of a new and more powerful kind, out of the Guild of Engineers' prototype machines. The party recovered all thirty, and has used three.
 ---
 
 # Prototype Cores
@@ -33,3 +33,7 @@ Billiam worked out from [[Theodore Blackwood|Theo]]'s ledger that thirty were ow
 **Episode 10.** Lark found Hollis's share in a bag taped under the toilet cistern at
 [[The Firebox]], so the party has all thirty: the bag with Aeska, and Alfie's ten
 stashed in his room at [[The Lantern and Ladder]].
+
+**Episode 11.** The thirty were put together in one satchel. Aeska and Calder used three
+in a bomb, which blew open the door of the Corewright prison with a sickly green blast.
+That leaves twenty-seven by count.

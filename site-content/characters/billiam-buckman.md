@@ -318,3 +318,23 @@ coming slowly towards him, and as it came near enough to make out, he was back,
 inside the enforcers' line. He played dead, and the last thing he saw before he was
 punched unconscious was whose they were: **the Corewright's Association's**. Only he
 knows. He was carried off.
+
+## Episode 11
+
+He woke strapped into a chair opposite Felix and would not answer the woman there, so
+she drugged him. [[Kerwin Aberford]] gave his own name and asked whether Billiam could
+do magic before he had the core. He could. *"Isn't it common courtesy to introduce
+yourself first?"* He would be called only Billy.
+
+When he refused his surname, [[Dr. Katarina Volkova|Dr. Volkova]] froze his left hand
+and broke off three fingers. Felix healed him with a word. When Felix began on his
+straps, Billiam told him: *"Just don't worry about me. Just get yourself out of here."*
+
+He told Volkova he had not seen very well, and she backhanded him. She came back to ask
+where Felix would go: *"If you were really friends, would you have left me here?"* With
+a hammer over his frozen arm he looked straight at her: ***"Try not to miss."*** She
+shattered it, then regrew it.
+
+The new arm came back outside its strap. When the blast shook the room he steered
+falling masonry into the other armrest, found the catch of the collar behind him and
+undid his ankles. He got to the door, and it was locked.

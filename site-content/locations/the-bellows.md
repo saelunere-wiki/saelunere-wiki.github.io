@@ -27,3 +27,10 @@ Calder took Billiam down to collect a report left for him at a steam outlet. On 
 way two [[The Below Boys|Below Boys]] stopped them for *"the informal toll system"*:
 two pennies each. Billiam picked out lowtalk in the tapping and whistling of the
 pipes, which Calder had heard for years without knowing it was speech.
+
+## Episode 11
+
+Under the Corewright spire the party found three doors of the same design, made to look
+like ordinary maintenance doors. One led into
+[[The Corewright's Association|the Corewrights']] prison, and they blew it open. One
+was warded the same way, and they left it. The third was a real maintenance closet.

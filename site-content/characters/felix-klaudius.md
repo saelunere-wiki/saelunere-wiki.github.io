@@ -230,3 +230,30 @@ and charged the five enforcers holding him. He went through them. Then the ropes
 over him, his legs were pulled together, and he was toppled and tied. They did not see
 him change, and were puzzled why a bullyboy was there at all. Nobody knows what happens
 when the shape runs out.
+
+## Episode 11
+
+He woke strapped into a chair, and knew the sound of her heels and then the voice from
+his three years as a captive. He saw her clearly for the first time, and
+[[Kerwin Aberford]] named her: [[Dr. Katarina Volkova|Dr. Volkova]], of
+[[The Institute of Physikers]]. He told her he thought his shape-changing came from the
+procedure, and that he knew of no side effects. Kerwin cut his chest and called him his
+*"most prized possession"*.
+
+He healed Billiam with a word. Something in the room stopped him changing shape, but
+not his other magic. **He teleported out of the chair**, the first time he had ever
+done it, with nobody having taught him. Billiam told him to go. *"I will try to get the
+others and then we'll get you back. I won't let you die."* He teleported through the
+door, into a converted tunnel of [[The Bellows]].
+
+Through glowing windows he saw about twenty glass pods, by his estimate, with an
+abomination being made in each. **Then he found his parents, alive.**
+[[Felix's Father|His father]] called to him from a cell and told him to get out, and
+[[Felix's Mother|his mother]] was in the next, barely responsive. *"I will come back
+for you both."* Far enough from the room to change again, he went under the far door as
+a scratcher.
+
+He met the others in the street by luck. Still a scratcher, he bit Aeska's ankle, and
+**he spoke to them in that form.** He led them back through the Bellows. In the fight he
+became a howl and mauled the first guard, and was hit and shot. When Lark asked which
+door was Billiam's: *"At the end."*

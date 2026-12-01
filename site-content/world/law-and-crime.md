@@ -19,6 +19,10 @@ Each guild of any size keeps its own **enforcers** - not constables, but muscle 
 cells in its own tower.
 
 
+## Teleporting
+
+**Teleporting is forbidden.** *(Said at the table, Episode 11.)*
+
 ## Organised crime
 Criminal groups exist, and they survive by being careful. It is squarely in their interest to **operate in secrecy and avoid disrupting the city's primary industries**, because doing so invites guild retribution - which is the one force that can genuinely come down on them.
 

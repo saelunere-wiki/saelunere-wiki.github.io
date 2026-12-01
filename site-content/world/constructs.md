@@ -120,3 +120,14 @@ Felix now knows of three kinds of abomination: the heavy-fisted one at
 [[The Abandoned Warehouse|the warehouse]], and a clawed one he ran from there, which
 fits the claw marks in its floor and walls. In the chase that night he took the shape of
 a bullyboy, and the enforcers who roped him could not work out why one was there.
+
+## Episode 11
+
+In the prison beneath the Corewright spire, Felix saw about twenty glass pods, by his
+estimate, with an abomination being made in each. He imagines it takes people. When
+the party broke in, a huge one pushed out through a broken window, angry and a little
+confused. Like the others, it is an abomination and **not a construct**.
+
+![The abomination in the corridor](_images/the-abomination-in-the-corridor.webp)
+
+Felix spoke to the others while he was a scratcher.

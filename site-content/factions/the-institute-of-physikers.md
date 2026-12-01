@@ -40,3 +40,8 @@ healing** after the shooting in [[Oblong Square]], and waited for him.
 On a tray in the cell where Felix was held, the party found scalpels, a bone saw and
 other surgical tools, every one stamped "IP" in a square, the Institute's mark. Lark
 took one.
+
+## Episode 11
+
+[[Kerwin Aberford]] introduced [[Dr. Katarina Volkova|Dr. Volkova]] as his colleague
+from the Institute, and his associate on the procedure.

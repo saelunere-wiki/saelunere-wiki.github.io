@@ -282,3 +282,18 @@ tried to grab her back: *"what do you want to do against like 20 enforcers?"* He
 the second core on a mirror image, four of him scattering down different streets, and
 got clear with Calder. He is at [[The Lantern and Ladder]] with the bag, where the ten
 from Alfie are stashed in his room.
+
+## Episode 11
+
+When Lark asked why he ran: *"Well, did you see how many of them there were?"* All
+thirty [[Prototype Cores|prototype cores]] were put together in one satchel. He knew
+the Corewright spire as a core factory with offices. He would have dealt with the
+Corewrights in disguise, perhaps sending one core with a letter first.
+
+At [[Claringbold's Yard]] he and Calder made the bomb. In the street a scratcher bit
+his ankle, and it was Felix. At the prison door the lightning ward caught him twice,
+the second time when he tried heating the lock.
+
+He cast *Silence* on the door and set off the charge with a thrown dagger, and the
+blast was bigger than the silence. His *Shatter* got past a guard's attempt to stop it,
+and broke windows and cell bars within its reach.

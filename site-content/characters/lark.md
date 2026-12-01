@@ -314,3 +314,23 @@ dropped it in the enforcers' path, the first time the others had seen her do it.
 saw someone struck down in the flour she pushed the cores into Aeska's hands, *"I think
 they got Billy!"*, and went back up the buildings. She was not seen. She is following the
 enforcers across the rooftops.
+
+## Episode 11
+
+She followed the enforcers for about an hour, into [[The Outlines]], and saw Billiam
+and Felix taken in through the front gate of the Corewright spire. She got back to
+[[The Lantern and Ladder]] at about two in the morning. To Aeska: *"You know, what if
+they just killed him? Would you let that happen? Why did you run away?"*
+
+In the morning she was for talking, and for trading [[Hollis]] and the cores for the
+two. Of blowing up a wall: *"That's so dangerous, they could die."* She looked at
+Calder, very concerned, wondering who he was and what he did for a living.
+
+She watched the spire, and followed two enforcers she recognised to a haulage warehouse
+worked by bullyboys, where she left them. She borrowed a shirt of Aeska's to pose as
+his assistant, until they met Felix. *"We have to go now."*
+
+At the prison door she set off a lightning ward by trying the lock, and dived clear.
+Calder told her to check for traps, and she pushed him away. Later he asked her to heal
+him, and she did, not wanting to. In the corridor she ran up beside Felix, *"Felix,
+what door is it?"*, and knocked out the guard he had mauled.
