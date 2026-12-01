@@ -1,16 +1,16 @@
 ---
 type: npc
-name: Alistar
+name: Alistar Marin
 faction: The Porter's Guild
 group: Other
 status: Porter's Guild agent
 pronouns: he/him
 summary: The silent, scarred half of the pair who came to the Plumb and Bob, and Gertrude's son.
 portrait: _images/the-scarred-man.webp
-aliases: [The scarred man, Alistair, Alistar Marin]
+aliases: [Alistar, Alistair, Alistair Marin, The scarred man]
 ---
 
-# Alistar
+# Alistar Marin
 
 A young Aela man, lean and hard-faced, with a scar running down through both lips
 and the chin. He wears the same heavy forest green and the same brass

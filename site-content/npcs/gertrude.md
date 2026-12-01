@@ -1,16 +1,16 @@
 ---
 type: npc
-name: Gertrude
+name: Gertrude Marin
 faction: The Porter's Guild
 group: Other
 status: Porter's Guild agent
 pronouns: she/her
 summary: A Porter's Guild agent looking for whoever did business with Theo.
 portrait: _images/the-woman-in-green.webp
-aliases: [The woman in green, Gertrude Marin]
+aliases: [Gertrude, The woman in green]
 ---
 
-# Gertrude
+# Gertrude Marin
 
 A large, broad woman past middle age with greying hair, in a heavy forest green
 overcoat. She wears **an official [[The Porter's Guild|Porter's Guild]] pin - the
