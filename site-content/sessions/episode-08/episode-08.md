@@ -15,6 +15,6 @@ summary: Calder robs Buckman's office, Alfie gives up ten of the cores, and Bill
 - **In brief:** [[Calder Flynn|Calder]] takes a secondment agreement and a set of blueprints out of [[Professor Benjamin Buckman|Buckman]]'s office, [[Alfie]] admits what he and [[Hollis]] took from the safe, and [[Billiam Buckman|Billiam]] goes home at the wrong hour.
 
 - [[Episode 8 - Summary]] - the scannable list of what happened
-- Episode 8 - Story - the narrative retelling, not written yet
+- [[Episode 8 - Story]] - the narrative retelling (optional, reads like a book)
 
 [Raw transcript of Episode 8](https://github.com/saelunere-wiki/saelunere-wiki.github.io/tree/main/site-content/sessions/episode-08/transcript) - for checking details, or writing your own version.
