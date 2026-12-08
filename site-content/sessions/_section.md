@@ -19,3 +19,4 @@ Each episode page also links to its raw transcript, kept in the repository.
 | [[Episode 9]] | 21 October 2026 | Tide 06, 756 |
 | [[Episode 10]] | 4 November 2026 | Tide 06-07, 756 |
 | [[Episode 11]] | 25 November 2026 | Tide 07, 756 |
+| [[Episode 12]] | 2 December 2026 | Tide 07, 756 |

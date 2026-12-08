@@ -46,7 +46,6 @@ episode: 8-10
 text: Alfie gives up ten cores and runs. Billiam leaves home over [[Denton]], and [[Hollis]] brings fighters to his door. That night they search [[The Abandoned Warehouse|the warehouse]], rob [[The Firebox]], and lose Billiam and Felix to [[The Corewright's Association]].
 ---
 date: Tide 07, 756
-episode: 10-11
-status: open
-text: Just past midnight, Lark follows the enforcers to [[The Corewright's Association|the Corewrights]]' spire. Beneath it Felix finds his parents alive and escapes into [[The Bellows]], then leads the others back. They blow the prison door open.
+episode: 10-12
+text: Just past midnight the enforcers take Billiam and Felix to [[The Corewright's Association|the Corewrights]]' spire. Felix finds his parents alive in the prison beneath it and escapes, then leads the others back in. They blow it open and get all three out.
 ```
