@@ -3,7 +3,7 @@ type: npc
 name: Shepherd
 faction: Claringbold's Yard
 group: Work & Crew
-status: Damaged, missing a leg
+status: Mended, at Claringbold's Yard
 summary: One of the two Bullyboys at Claringbold's Yard, and the only witness to the raid.
 ---
 
@@ -41,3 +41,8 @@ noises? *"Noises. Yes, yes."*
 When the creature came out of the crate, Shepherd fled from it. Then it went to
 Billiam where he lay at the gate, nudged him with its lamp, hooked its lamp head round
 him and dragged him back towards the office.
+
+## Episode 12
+
+Shepherd nudged Billiam towards Steam Bun. Aeska refitted his leg at last, and Shepherd
+followed him round for the rest of the day.

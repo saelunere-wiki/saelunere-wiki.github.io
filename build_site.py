@@ -1486,7 +1486,7 @@ def build():
             id=p.id,
             t=p.title.replace("\\", "\\\\").replace('"', '\\"'),
             ty=type_label(p),
-            tx=plain_text(p.body)[:600].lower().replace("\\", "\\\\").replace('"', '\\"'),
+            tx=plain_text(p.body).lower()  # full text: a [:600] cap hid anything below the top of a page.replace("\\", "\\\\").replace('"', '\\"'),
         ) for p in ordered
     ) + "]"
     valid_ids = ["home"] + [sid for sid, _ in section_overviews] + [p.id for p in ordered]

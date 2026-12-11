@@ -297,3 +297,16 @@ the second time when he tried heating the lock.
 He cast *Silence* on the door and set off the charge with a thrown dagger, and the
 blast was bigger than the silence. His *Shatter* got past a guard's attempt to stop it,
 and broke windows and cell bars within its reach.
+
+## Episode 12
+
+He heated the golem's core and could not pull it free with *Mage Hand*. He fused the
+guards' door with *Heat Metal*, blew the jammed cell doors open with *Thunderwave*, and
+with Calder brought the tunnel mouth down in burning debris. Ten of the
+[[Prototype Cores|prototype cores]] are on him, and seventeen in his room at
+[[The Gantry]].
+
+He apologised to Billiam for not going back for him. He refitted [[Shepherd]]'s leg,
+started on [[Steam Bun]] with Felix, and gave Felix two ducats: *"You need to look good for
+the job."* In his room he worked on a secret project. With Calder and Felix he is learning
+a dispel.

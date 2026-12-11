@@ -131,3 +131,11 @@ confused. Like the others, it is an abomination and **not a construct**.
 ![The abomination in the corridor](_images/the-abomination-in-the-corridor.webp)
 
 Felix spoke to the others while he was a scratcher.
+
+## Episode 12
+
+The DM called the creature in the corridor **a flesh golem**. Its core sits in a metal
+bucket in its chest, behind a grill joined to its machinery, the same design as the one at
+Claringbold's Yard. It drank Lark's psionic strike and seems resistant to that kind of
+magic, and **it feels pain**. Billiam killed it, and it lies in [[The Bellows]] with its
+core still in it. All five have seen more of them in tubes, dormant.

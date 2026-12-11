@@ -284,3 +284,14 @@ was a maintenance closet.
 
 He set the charge at the prison door. In the fight a guard stopped his *Shatter*:
 *"Stop, stop, criminal scum."* *"No,"* he shouted back, and took cover.
+
+## Episode 12
+
+His lockpicks were no use on the jammed cell doors. He threw fire at the doorway and, with
+Aeska, brought the tunnel mouth down in burning debris on his last spell. Back at
+[[The Gantry]] he lay on his bed and could not rest.
+
+He read [[Margaret Klaudius|Margaret]]'s sleep as something that has to be dispelled. He
+would not trust the College's professors with it, and offered [[Orson Thorne]]. That
+evening he researched a dispel at the College, to learn with Aeska and Felix. As Mr. C he
+sent word to his crew to find out what is being said about the night.

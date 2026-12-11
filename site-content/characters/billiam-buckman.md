@@ -338,3 +338,17 @@ shattered it, then regrew it.
 The new arm came back outside its strap. When the blast shook the room he steered
 falling masonry into the other armrest, found the catch of the collar behind him and
 undid his ankles. He got to the door, and it was locked.
+
+## Episode 12
+
+From his cell's porthole his *Witch Bolt* came out crackling green, the colour of the core
+in him, and left a guard's black skeleton standing for a moment. He *Commanded* the other
+guard to him, and Felix killed him. Let out in a towel: *"I've never felt better."* From
+sixty feet he killed the golem with a spark.
+
+The Corewrights kept what he had on him, a little under half his money. He fetched his
+things from [[The Lantern and Ladder]], drew a map from memory of the way back to the
+prison, and told the others about the woman, about [[Kerwin Aberford]], and about Felix
+teleporting out. His regrown arm is hairless. He has started making
+[[Claringbold's Yard]] the party's base, with new locks so only they have keys. To Aeska:
+*"You made the right choice."*

@@ -47,5 +47,5 @@ text: Alfie gives up ten cores and runs. Billiam leaves home over [[Denton]], an
 ---
 date: Tide 07, 756
 episode: 10-12
-text: Just past midnight the enforcers take Billiam and Felix to [[The Corewright's Association|the Corewrights]]' spire. Felix finds his parents alive in the prison beneath it and escapes, then leads the others back in. They blow it open and get all three out.
+text: Just past midnight, Lark follows the enforcers to [[The Corewright's Association|the Corewrights]]' spire. By half past eight the five have broken open its prison and freed Billiam and Felix's parents. [[Claringbold's Yard]] becomes their base.
 ```

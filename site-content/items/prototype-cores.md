@@ -2,7 +2,7 @@
 type: item
 name: Prototype Cores
 aliases: [Prototype Core, prototype cores, modified cores]
-summary: Essence cores of a new and more powerful kind, out of the Guild of Engineers' prototype machines. The party recovered all thirty and has used three, leaving twenty-seven.
+summary: Essence cores of a new and more powerful kind, out of the Guild of Engineers' prototype machines. The party recovered all thirty and has used three: seventeen are at the Gantry and ten with Aeska.
 ---
 
 # Prototype Cores
@@ -40,3 +40,5 @@ stashed in his room at [[The Lantern and Ladder]].
 **Episode 11.** The thirty were put together in one satchel. Aeska and Calder used three
 in a bomb, which blew open the door of the Corewright prison with a sickly green blast.
 That leaves twenty-seven by count.
+
+**Episode 12.** Seventeen are kept at [[The Gantry]], and Aeska has the other ten.

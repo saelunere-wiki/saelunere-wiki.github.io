@@ -85,7 +85,7 @@ prison. One reinforced door seems to lead up. The other leads out to the Bellows
 disguised as an ordinary maintenance door and warded with lightning. On Tide 07 the
 party blew it off its hinges.
 
-Cells line one side of the corridor, and [[Felix's Father]] and [[Felix's Mother]] are
+Cells line one side of the corridor, and [[Tom Klaudius]] and [[Margaret Klaudius]] are
 in two of them. Through glowing windows on the other side Felix saw about twenty glass
 pods, by his estimate, with an abomination being made in each. The guards carry pistols
 and batons, and know some basic magic for stopping other people's.
@@ -98,3 +98,14 @@ collars, and machines joined to them. Something in it stopped Felix changing sha
 not his other magic.
 
 ![The room where Billiam and Felix were held](_images/the-corewright-lab.webp)
+
+## Episode 12
+
+The party broke the prison open. Through the broken windows all five saw **the golem
+lab**: rows of tubes with flesh golems suspended in fluid, one broken and the rest
+dormant. More than ten guards came down the stairs from the spire. The Corewrights still
+hold everything Felix had on him.
+
+[[Tom Klaudius]] told Felix the Corewrights want people with certain characteristics,
+magic or the lack of it, to narrow down what makes the operation work, and that Felix is
+*"the only successful one."*

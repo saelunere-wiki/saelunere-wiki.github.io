@@ -31,3 +31,8 @@ will not get any worse - it simply cannot work.
 
 Felix and Aeska spent a couple of hours on him, Felix mending what he could. He took one
 step and collapsed sideways again.
+
+## Episode 12
+
+Felix and Aeska started on him again with *Mending*. He is in a worse state than Shepherd
+was.

@@ -41,3 +41,8 @@ money**.
 
 - **Taught and is visited by** [[Calder Flynn]]
 - **Looked after by** [[Johan Flynn]] and [[Vanessa Flynn]]
+
+## Episode 12
+
+Calder suggested him as someone who might break [[Margaret Klaudius|Margaret]]'s sleep,
+though *"he's every now and then losing his mind."*

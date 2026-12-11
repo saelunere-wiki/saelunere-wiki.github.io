@@ -62,3 +62,8 @@ the two marks of his first shift were a starting bonus.
 ## Episode 9
 
 Billiam and Felix mean to ask her about the cores, since she worked with [[Shrapnel]].
+
+## Episode 12
+
+Felix came in at about nine, looking rough. She wants a report from him by the end of the
+week, and talked of maybe taking him on full time.

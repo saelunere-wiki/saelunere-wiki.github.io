@@ -334,3 +334,16 @@ At the prison door she set off a lightning ward by trying the lock, and dived cl
 Calder told her to check for traps, and she pushed him away. Later he asked her to heal
 him, and she did, not wanting to. In the corridor she ran up beside Felix, *"Felix,
 what door is it?"*, and knocked out the guard he had mauled.
+
+## Episode 12
+
+She tripped the golem, held the tunnel mouth, and drew it after her into
+[[The Bellows]]. It drank her psionic strike. In the escape she pulled
+[[Tom Klaudius|Tom]] along by telekinesis. Under the Outskirts she told a shopkeeper her
+friends had been robbed by [[The Below Boys]], and paid a mark for clothes for Felix's
+parents.
+
+At [[Claringbold's Yard]] she asked Tom how they ended up there, and did not let him off:
+*"It just doesn't sound like anything good parents would do for their child."* She
+checked in with [[Madame Rooke]] and [[Nell]], and trained in the yard. On hearing Felix
+had teleported: *"You can't do that."*

@@ -14,5 +14,10 @@ a converted factory, with shed-like rooms down one side that can be rented.
 
 ## Episode 11
 
-Lark, Aeska and Calder met here at about noon on Tide 07, after Lark had watched the
+Lark, Aeska and Calder met here early in the morning on Tide 07, after Lark had watched the
 Corewright spire and the other two had made their bomb.
+
+## Episode 12
+
+Aeska and Calder have a room here, where seventeen of the party's
+[[Prototype Cores|prototype cores]] are kept. They came back here after the prison.

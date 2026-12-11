@@ -34,3 +34,10 @@ Under the Corewright spire the party found three doors of the same design, made 
 like ordinary maintenance doors. One led into
 [[The Corewright's Association|the Corewrights']] prison, and they blew it open. One
 was warded the same way, and they left it. The third was a real maintenance closet.
+
+## Episode 12
+
+The party lost the Corewright guards in the tunnels and came up under the Outskirts, where
+there is a small community under the rich districts: washerwomen, and a general store on a
+corner. Its keeper warned them the Corewrights are just above. The flesh golem's body lies
+in the tunnel by the prison.

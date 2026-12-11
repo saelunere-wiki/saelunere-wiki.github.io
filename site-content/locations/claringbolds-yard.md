@@ -2,7 +2,7 @@
 type: location
 name: Claringbold's Yard
 aliases: [Claringbolds Yard, Claringbold's]
-summary: The breakers' yard on the edge of the Core where Billiam works.
+summary: The breakers' yard on the edge of the Core where Billiam works, and the party's base.
 ---
 
 # Claringbold's Yard
@@ -123,3 +123,11 @@ matches Theo's ledger.
 
 The chain and lock were still as the party left them. Aeska and Calder made a bomb here
 from three [[Prototype Cores|prototype cores]].
+
+## Episode 12
+
+**The party's base.** Felix's parents were brought here from the prison. Billiam started
+on repairs and fitted new locks so only the party has keys: *"I don't think Shrapnel is in
+much of a position to protest."* Aeska refitted [[Shepherd]]'s leg, and he and Felix
+started on [[Steam Bun]]. All five, [[Tom Klaudius|Tom]] and
+[[Margaret Klaudius|Margaret]] slept in the office.

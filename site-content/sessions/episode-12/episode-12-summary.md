@@ -50,8 +50,8 @@ summary: The corridor fight ends, Billiam and Felix's parents come out of the pr
 
 ## NPCs, locations, factions
 
-- **[[Felix's Father]]** - Tom Klaudius, named at last, and offering the family's old connections and whatever information he can get.
-- **[[Felix's Mother]]** - Margaret Klaudius, alive and asleep, and not waking without a dispel.
+- **[[Tom Klaudius]]** - Felix's father, named at last, and offering the family's old connections and whatever information he can get.
+- **[[Margaret Klaudius]]** - Felix's mother, alive and asleep, and not waking without a dispel.
 - **[[Claringbold's Yard]]** - the party's base now, by their own keys, and housing seven people.
 - **[[Shepherd]]** - repaired and attached to Aeska. **[[Steam Bun]]** - repairs started.
 - **[[Lucile Fexfield]]** - wants a report by the end of the week and has raised full-time work.

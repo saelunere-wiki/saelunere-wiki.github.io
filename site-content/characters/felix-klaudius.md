@@ -248,8 +248,8 @@ door, into a converted tunnel of [[The Bellows]].
 
 Through glowing windows he saw about twenty glass pods, by his estimate, with an
 abomination being made in each. **Then he found his parents, alive.**
-[[Felix's Father|His father]] called to him from a cell and told him to get out, and
-[[Felix's Mother|his mother]] was in the next, barely responsive. *"I will come back
+[[Tom Klaudius|His father]] called to him from a cell and told him to get out, and
+[[Margaret Klaudius|his mother]] was in the next, barely responsive. *"I will come back
 for you both."* Far enough from the room to change again, he went under the far door as
 a scratcher.
 
@@ -257,3 +257,17 @@ He met the others in the street by luck. Still a scratcher, he bit Aeska's ankle
 **he spoke to them in that form.** He led them back through the Bellows. In the fight he
 became a howl and mauled the first guard, and was hit and shot. When Lark asked which
 door was Billiam's: *"At the end."*
+
+## Episode 12
+
+The golem knocked him out of his howl form, and he came round in his own shape when Aeska
+healed him. He ran a guard through with a flaming blade, took the guard's keys and let
+Billiam out. **He brought his parents out.** His mother would not wake, so he carried her
+through [[The Bellows]] under *Longstrider*. The Corewrights kept everything he had on
+him: his money, daggers, leather armour and tools.
+
+He reached [[Fexfield Scrappers]] at about nine. [[Lucile Fexfield|Lucile]] wants a report
+by the end of the week, and talked of full time. Alone with [[Tom Klaudius|his father]]:
+*"Never do this to me again. I was locked up there for three years. Theo got me out."* He
+told his father that Billiam has a core. Aeska gave him two ducats for clothes. With Calder
+and Aeska he is learning a dispel, for [[Margaret Klaudius|his mother]].
